@@ -17,7 +17,7 @@ npm ci
 npm run dev
 ```
 
-`PDF-Render` also needs its sample form, so run `npm run gen:sample` before `npm run dev`.
+Use the same commands in `PDF-Render`. It creates its sample form the first time it starts.
 
 Dependencies come from npm under their own licenses. SuperDoc's DOCX engine is
 [proprietary](https://docs.superdoc.dev/resources/docx-engine-license) and may not be redistributed,
